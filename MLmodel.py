@@ -18,3 +18,14 @@ for i in range(1000):
    W=W-Lr*dw/n   
    B=B-Lr*db/n
 print(W," ",B," ")
+
+
+
+# for i in range(1000):
+#    error = (W*x + B) - y          # predict and compare
+#    dw = np.mean(error * x)        # gradients
+#    db = np.mean(error)
+#    W -= Lr * dw                   # update
+#    B -= Lr * db
+#    if i % 100 == 0:
+#        print(i, np.mean(error**2) / 2)   # check
